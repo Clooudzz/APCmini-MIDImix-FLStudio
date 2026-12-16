@@ -24,6 +24,9 @@ APCmini-MIDImix-FLStudio/
 ```
 
 ---
+<img width="600" height="600" alt="image" src="https://github.com/user-attachments/assets/3a0c5f98-ac34-4d1b-948c-6fe2e2f7b045" />
+<img width="350" height="299" alt="image" src="https://github.com/user-attachments/assets/9209f2fd-70a2-4c46-a564-91e6e4d421f1" />
+
 
 ## Requisitos / Requirements
 
