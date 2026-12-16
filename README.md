@@ -9,9 +9,11 @@ like in Ableton Live (Session View, clip launching, Performance Mode and Mixer),
 > Hecho por **Fernando** · Instagram: **[@clooudz_music](https://instagram.com/clooudz_music)**
 > ¿Dudas o problemas? / Questions or issues? → **DM a @clooudz_music**
 
+> DEMO https://www.youtube.com/watch?v=5OOL1kvehlk
+
 ---
 
-## 📦 Contenido / Contents
+## Contenido / Contents
 
 ```
 APCmini-MIDImix-FLStudio/
@@ -23,7 +25,7 @@ APCmini-MIDImix-FLStudio/
 
 ---
 
-## ✅ Requisitos / Requirements
+## Requisitos / Requirements
 
 - **FL Studio** (Windows).
 - **AKAI APC mini mk2** y/o **AKAI MIDImix**.
@@ -31,7 +33,7 @@ APCmini-MIDImix-FLStudio/
 
 ---
 
-## 🛠️ Instalación / Installation
+## Instalación / Installation
 
 **ESPAÑOL**
 
@@ -77,7 +79,7 @@ APCmini-MIDImix-FLStudio/
 
 ---
 
-## 🎛️ APC mini mk2 — Controles / Controls
+## APC mini mk2 — Controles / Controls
 
 | Control | Función / Function |
 |---|---|
@@ -99,7 +101,7 @@ APCmini-MIDImix-FLStudio/
 
 ---
 
-## 🎚️ MIDImix — Controles / Controls
+## MIDImix — Controles / Controls
 
 | Control | Función / Function |
 |---|---|
@@ -120,7 +122,7 @@ Something not working, or want to suggest an improvement?
 
 ---
 
-## 📄 Licencia / License
+## Licencia / License
 
 [MIT](LICENSE) © 2026 Fernando (clooudz_music) — libre para usar, modificar y compartir
 manteniendo el crédito. / Free to use, modify and share, keeping the credit.
