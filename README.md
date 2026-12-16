@@ -93,10 +93,8 @@ APCmini-MIDImix-FLStudio/
 | Combinación / Combo | Acción / Action |
 |---|---|
 | **Shift + ◄ ► ▲ ▼** | Mover la caja de sesión (izq/der/arriba/abajo). / Move the session box. |
-| **Shift + Volume/Pan/Send/Device** | Cambiar el modo de los faders. / Switch the fader mode. |
 | **Shift + Clip Stop / Solo / Mute / Select** | Cambiar el modo de los botones de pista. / Switch the track-button mode. |
 | **Shift + Rec Arm** | Grabar (Record). |
-| **Shift + Drum** | Abrir / cerrar la ventana del **FPC**. / Open / close the **FPC** window. |
 | **Shift + Stop All Clips** | Detener todos los clips. / Stop all clips. |
 
 ---
@@ -108,7 +106,6 @@ APCmini-MIDImix-FLStudio/
 | **MUTE** (fila 1) | Mute del canal del Mixer (LED encendido = canal activo, como Ableton). / Mute mixer track (LED on = active). |
 | **SOLO + MUTE** | Solo del canal (mientras SOLO está presionado los LEDs muestran el solo). / Solo track. |
 | **REC ARM** (fila 2) | Armar grabación del canal. / Arm track for recording. |
-| **BANK LEFT / RIGHT** | Moverse de 8 en 8 canales. / Move 8 channels at a time. |
 | **Faders y perillas / Faders & knobs** | Libres para asignar con **"Link to controller"** o **Multilink**. / Free to assign via Link to controller or Multilink. |
 
 ---
